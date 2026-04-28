@@ -41,7 +41,7 @@ const handleFormSubmit = async (e) => {
 
   try {
     // ⚠️ Remplace 'VOTRE_ID_FORMSPREE' par ton vrai ID formspree.io
-    const response = await fetch('https://formspree.io/f/VOTRE_ID_FORMSPREE', {
+    const response = await fetch('https://formspree.io/f/meevbbvp', {
       method: 'POST',
       body: formData,
       headers: { 'Accept': 'application/json' }
